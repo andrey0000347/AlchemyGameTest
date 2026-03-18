@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="79.131" tests="2" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="22"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1251"/>
+    <property name="java.class.path" value="C:\Users\alebe\IdeaProjects\AlcemyGameTest\target\test-classes;C:\Users\alebe\IdeaProjects\AlcemyGameTest\target\classes;C:\Users\alebe\.m2\repository\io\appium\java-client\7.6.0\java-client-7.6.0.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-java\3.141.59\selenium-java-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\3.141.59\selenium-chrome-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\3.141.59\selenium-edge-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\3.141.59\selenium-firefox-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\3.141.59\selenium-ie-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-opera-driver\3.141.59\selenium-opera-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\3.141.59\selenium-remote-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\3.141.59\selenium-safari-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\net\bytebuddy\byte-buddy\1.8.15\byte-buddy-1.8.15.jar;C:\Users\alebe\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\alebe\.m2\repository\com\google\guava\guava\25.0-jre\guava-25.0-jre.jar;C:\Users\alebe\.m2\repository\com\google\code\findbugs\jsr305\1.3.9\jsr305-1.3.9.jar;C:\Users\alebe\.m2\repository\org\checkerframework\checker-compat-qual\2.0.0\checker-compat-qual-2.0.0.jar;C:\Users\alebe\.m2\repository\com\google\errorprone\error_prone_annotations\2.1.3\error_prone_annotations-2.1.3.jar;C:\Users\alebe\.m2\repository\com\google\j2objc\j2objc-annotations\1.1\j2objc-annotations-1.1.jar;C:\Users\alebe\.m2\repository\org\codehaus\mojo\animal-sniffer-annotations\1.14\animal-sniffer-annotations-1.14.jar;C:\Users\alebe\.m2\repository\com\squareup\okhttp3\okhttp\3.11.0\okhttp-3.11.0.jar;C:\Users\alebe\.m2\repository\com\squareup\okio\okio\1.14.0\okio-1.14.0.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-support\3.141.59\selenium-support-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-api\3.141.59\selenium-api-3.141.59.jar;C:\Users\alebe\.m2\repository\com\google\code\gson\gson\2.8.8\gson-2.8.8.jar;C:\Users\alebe\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\alebe\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\alebe\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\alebe\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\alebe\.m2\repository\cglib\cglib\3.3.0\cglib-3.3.0.jar;C:\Users\alebe\.m2\repository\org\ow2\asm\asm\7.1\asm-7.1.jar;C:\Users\alebe\.m2\repository\commons-validator\commons-validator\1.7\commons-validator-1.7.jar;C:\Users\alebe\.m2\repository\commons-beanutils\commons-beanutils\1.9.4\commons-beanutils-1.9.4.jar;C:\Users\alebe\.m2\repository\commons-digester\commons-digester\2.1\commons-digester-2.1.jar;C:\Users\alebe\.m2\repository\commons-collections\commons-collections\3.2.2\commons-collections-3.2.2.jar;C:\Users\alebe\.m2\repository\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar;C:\Users\alebe\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-context\5.3.10\spring-context-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-aop\5.3.10\spring-aop-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-beans\5.3.10\spring-beans-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-core\5.3.10\spring-core-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-jcl\5.3.10\spring-jcl-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-expression\5.3.10\spring-expression-5.3.10.jar;C:\Users\alebe\.m2\repository\org\aspectj\aspectjweaver\1.9.7\aspectjweaver-1.9.7.jar;C:\Users\alebe\.m2\repository\org\slf4j\slf4j-api\1.7.32\slf4j-api-1.7.32.jar;C:\Users\alebe\.m2\repository\org\testng\testng\7.7.1\testng-7.7.1.jar;C:\Users\alebe\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\alebe\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\alebe\.m2\repository\org\slf4j\slf4j-simple\2.0.9\slf4j-simple-2.0.9.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/Moscow"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="22"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="RU"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
+    <property name="sun.java.command" value="C:\Users\alebe\AppData\Local\Temp\surefire7990876924543094870\surefirebooter-20260315134004107_3.jar C:\Users\alebe\AppData\Local\Temp\surefire7990876924543094870 2026-03-15T13-40-03_978-jvmRun1 surefire-20260315134004107_1tmp surefire_0-20260315134004107_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\alebe\IdeaProjects\AlcemyGameTest\target\test-classes;C:\Users\alebe\IdeaProjects\AlcemyGameTest\target\classes;C:\Users\alebe\.m2\repository\io\appium\java-client\7.6.0\java-client-7.6.0.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-java\3.141.59\selenium-java-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\3.141.59\selenium-chrome-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\3.141.59\selenium-edge-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\3.141.59\selenium-firefox-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\3.141.59\selenium-ie-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-opera-driver\3.141.59\selenium-opera-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\3.141.59\selenium-remote-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\3.141.59\selenium-safari-driver-3.141.59.jar;C:\Users\alebe\.m2\repository\net\bytebuddy\byte-buddy\1.8.15\byte-buddy-1.8.15.jar;C:\Users\alebe\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\alebe\.m2\repository\com\google\guava\guava\25.0-jre\guava-25.0-jre.jar;C:\Users\alebe\.m2\repository\com\google\code\findbugs\jsr305\1.3.9\jsr305-1.3.9.jar;C:\Users\alebe\.m2\repository\org\checkerframework\checker-compat-qual\2.0.0\checker-compat-qual-2.0.0.jar;C:\Users\alebe\.m2\repository\com\google\errorprone\error_prone_annotations\2.1.3\error_prone_annotations-2.1.3.jar;C:\Users\alebe\.m2\repository\com\google\j2objc\j2objc-annotations\1.1\j2objc-annotations-1.1.jar;C:\Users\alebe\.m2\repository\org\codehaus\mojo\animal-sniffer-annotations\1.14\animal-sniffer-annotations-1.14.jar;C:\Users\alebe\.m2\repository\com\squareup\okhttp3\okhttp\3.11.0\okhttp-3.11.0.jar;C:\Users\alebe\.m2\repository\com\squareup\okio\okio\1.14.0\okio-1.14.0.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-support\3.141.59\selenium-support-3.141.59.jar;C:\Users\alebe\.m2\repository\org\seleniumhq\selenium\selenium-api\3.141.59\selenium-api-3.141.59.jar;C:\Users\alebe\.m2\repository\com\google\code\gson\gson\2.8.8\gson-2.8.8.jar;C:\Users\alebe\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\alebe\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\alebe\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\alebe\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\alebe\.m2\repository\cglib\cglib\3.3.0\cglib-3.3.0.jar;C:\Users\alebe\.m2\repository\org\ow2\asm\asm\7.1\asm-7.1.jar;C:\Users\alebe\.m2\repository\commons-validator\commons-validator\1.7\commons-validator-1.7.jar;C:\Users\alebe\.m2\repository\commons-beanutils\commons-beanutils\1.9.4\commons-beanutils-1.9.4.jar;C:\Users\alebe\.m2\repository\commons-digester\commons-digester\2.1\commons-digester-2.1.jar;C:\Users\alebe\.m2\repository\commons-collections\commons-collections\3.2.2\commons-collections-3.2.2.jar;C:\Users\alebe\.m2\repository\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar;C:\Users\alebe\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-context\5.3.10\spring-context-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-aop\5.3.10\spring-aop-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-beans\5.3.10\spring-beans-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-core\5.3.10\spring-core-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-jcl\5.3.10\spring-jcl-5.3.10.jar;C:\Users\alebe\.m2\repository\org\springframework\spring-expression\5.3.10\spring-expression-5.3.10.jar;C:\Users\alebe\.m2\repository\org\aspectj\aspectjweaver\1.9.7\aspectjweaver-1.9.7.jar;C:\Users\alebe\.m2\repository\org\slf4j\slf4j-api\1.7.32\slf4j-api-1.7.32.jar;C:\Users\alebe\.m2\repository\org\testng\testng\7.7.1\testng-7.7.1.jar;C:\Users\alebe\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\alebe\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\alebe\.m2\repository\org\slf4j\slf4j-simple\2.0.9\slf4j-simple-2.0.9.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\alebe"/>
+    <property name="user.language" value="ru"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-22"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\alebe\IdeaProjects\AlcemyGameTest"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\alebe\AppData\Local\Temp\surefire7990876924543094870\surefirebooter-20260315134004107_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="22.0.2+9-70"/>
+    <property name="user.name" value="alebe"/>
+    <property name="stdout.encoding" value="Cp1251"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\alebe\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\alebe\AppData\Local\Temp\"/>
+    <property name="java.version" value="22.0.2"/>
+    <property name="user.dir" value="C:\Users\alebe\IdeaProjects\AlcemyGameTest"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1251"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk1.8.0_211\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\Program Files\Java\jdk1.8.0_211\bin;C:\Android\android-sdk\tools;C:\Android\android-sdk\platform-tools;C:\Android\android-sdk\tools\bin;;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.2\plugins\maven\lib\maven3\bin;C:\Program Files\Java\jdk-22\bin;C:\Program Files\Java\jdk-22\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\alebe\AppData\Local\Microsoft\WindowsApps;C:\Program Files\liquibase;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.2\bin;C:\tools\maven\apache-maven-3.9.12\bin;;C:\ProgramData\chocolatey\bin;C:\Users\alebe\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1251"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="22.0.2+9-70"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="66.0"/>
+  </properties>
+  <testcase name="testStartGame" classname="com.alchemy.tests.AlchemyGameTest" time="5.628">
+    <system-out><![CDATA[ Setting up Appium driver...
+ Capabilities:
+  - platformName: Android
+  - appPackage: com.ilyin.alchemy
+  - appActivity: com.ilyin.app_google_core.GoogleAppActivity
+ Driver initialized successfully!
+ Current Package: com.ilyin.alchemy
+ Current Activity: com.ilyin.app_google_core.GoogleAppActivity
+Page Object инициализирован
+
+=== ТЕСТ 1: НАЖАТИЕ НА КНОПКУ PLAY ===
+
+🎮 ЗАПУСК ИГРЫ:
+1️⃣ Нажимаем кнопку Play...
+✅ Кнопка Play нажата
+2️⃣ Ожидаем загрузки игрового экрана...
+✅ Игровой экран загружен!
+ ТЕСТ 1 ПРОЙДЕН - ИГРА ЗАПУЩЕНА!
+
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+мар. 15, 2026 1:40:13 PM io.appium.java_client.remote.AppiumCommandExecutor$1 lambda$0
+INFO: Detected dialect: W3C
+]]></system-err>
+  </testcase>
+  <testcase name="testGetHintAndVerifyCount" classname="com.alchemy.tests.AlchemyGameTest" time="58.615">
+    <system-out><![CDATA[Page Object инициализирован
+
+=== ТЕСТ 2: ПОЛУЧЕНИЕ ПОДСКАЗКИ И ПРОВЕРКА КОЛИЧЕСТВА ===
+ Открываем экран подсказок...
+ Открываем экран подсказок...
+  Нажимаем элемент в левом верхнем углу
+✅ Экран подсказок открыт!
+
+🔍 Поиск количества подсказок...
+  Найдено TextView: 11
+  Текст: "Your hints", Y=148
+  Текст: "2", Y=143
+   Найдено число подсказок: 2
+ Подсказок ДО: "2"
+2️ Нажимаем на кнопку Watch...
+ Получение подсказок за рекламу...
+  Ожидаем активации кнопки Watch...
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка еще загружается (Loading)... ждем
+  Кнопка Watch появилась! Нажимаем...
+Реклама запущена. Ждем 30 секунд...
+30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1  30 секунд прошло
+4️ Снова открываем экран подсказок...
+ Открываем экран подсказок...
+ Не удалось открыть экран подсказок
+
+🔍 Поиск количества подсказок...
+  Найдено TextView: 12
+  Текст: "Your hints", Y=148
+  Текст: "4", Y=143
+   Найдено число подсказок: 4
+ Подсказок ПОСЛЕ: "4"
+ Количество подсказок = 4
+ ТЕСТ 2 ПРОЙДЕН - ПОДСКАЗКА ПОЛУЧЕНА
+
+]]></system-out>
+  </testcase>
+</testsuite>
